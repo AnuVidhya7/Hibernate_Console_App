@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Oracle Database settings -->
+        
+        
+        <property name="hibernate.connection.driver_class">
+            oracle.jdbc.driver.OracleDriver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:oracle:thin:@localhost:1521:xe
+        </property>
+
+        <property name="hibernate.connection.username">
+            anu
+        </property>
+
+        <property name="hibernate.connection.password">
+            Anuvidhya$7
+        </property>
+        <property name="hibernate.transaction.jta.platform">
+    org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform
+</property>
+        
+
+        <!-- Hibernate settings -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Mapping classes -->
+        <mapping class="com.bloodcamp.bean.DonorRegistration"/>
+        <mapping class="com.bloodcamp.bean.ScreeningResult"/>
+
+    </session-factory>
+</hibernate-configuration>
